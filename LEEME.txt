@@ -1,0 +1,33 @@
+SUBIR "MI CAMPUS DE ESTUDIO" A FIREBASE (desde una computadora)
+
+1. Instala Node.js (versión LTS) desde https://nodejs.org
+2. Entra a https://console.firebase.google.com y crea un proyecto.
+   El plan gratuito (Spark) alcanza para publicar esta app.
+3. Descomprime este zip.
+4. Abre una terminal dentro de la carpeta "campus-estudio" (donde está firebase.json) y escribe:
+
+     npm install -g firebase-tools
+     firebase login
+     firebase use --add        (elige tu proyecto; si pide un alias, escribe: default)
+     firebase deploy --only hosting
+
+5. Al terminar verás "Hosting URL". Esa es la dirección de tu app.
+
+IMPORTANTE
+- Tus datos y PDF se guardan en cada dispositivo. El celular y la computadora NO se sincronizan.
+- Si borras los datos del navegador, se pierden.
+- No se copian los datos que ya tengas en la versión de Claude.
+- En esta versión no están los apuntes con Claude ni el traductor.
+- Para actualizar la app, reemplaza TODA la carpeta "public" y repite "firebase deploy --only hosting".
+
+INSTALARLA EN EL CELULAR Y USARLA SIN INTERNET
+- Abre la dirección de tu app (Hosting URL) en el celular, CON internet, una primera vez. Ahí se guarda todo en el equipo (unos 3 MB).
+- Android (Chrome): menú de los tres puntos > "Instalar app" (o "Añadir a la pantalla de inicio").
+- iPhone (Safari): botón Compartir > "Añadir a pantalla de inicio".
+- Desde ese momento abre con su ícono y funciona sin conexión: PDF, tareas, apuntes, pomodoro, graficador, editor de código y SQL.
+- Al publicar una versión nueva, la app la descarga sola la próxima vez que se abra con internet.
+
+AVISOS DE EXÁMENES Y TAREAS (solo en la app instalada)
+- En Inicio, abajo, pulsa "Activar avisos" y acepta el permiso.
+- Avisa 7 días, 1 día y el mismo día de cada examen, y 1 día antes de cada tarea con fecha.
+- Si la app está abierta, o la abres, los avisos llegan en el momento. Con la app cerrada funciona en Android (Chrome) cuando el sistema lo permite, pero no está garantizado. En iPhone solo funciona si la instalaste en la pantalla de inicio.
